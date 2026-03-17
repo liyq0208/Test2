@@ -1,0 +1,18 @@
+# Virtual environment directory named ".env"
+.env/
+
+# Python cache/temp files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Build/distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Native dynamic/shared library artifacts
+*.so
+*.dylib
+*.dll
